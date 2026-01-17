@@ -2,10 +2,51 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <title>테스트</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>모바일 신분증 DEMO</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>index.html 생성 성공</h1>
-  <p>이 화면이 보이면 정상입니다.</p>
+
+<div class="app-frame">
+
+  <div class="watermark">DEMO · 연구용</div>
+
+  <!-- 로그인 -->
+  <section class="screen active" id="login">
+    <h2>모바일 신분증</h2>
+    <input placeholder="아이디 (아무거나)">
+    <input type="password" placeholder="비밀번호 (아무거나)">
+    <button onclick="goFace()">로그인</button>
+  </section>
+
+  <!-- 가짜 FaceID -->
+  <section class="screen" id="face">
+    <div class="face-box">
+      <div class="face-line"></div>
+    </div>
+    <p>Face ID 인증 중...</p>
+  </section>
+
+  <!-- 신분증 카드 -->
+  <section class="screen" id="card">
+    <header>모바일 신분증 (DEMO)</header>
+
+    <div class="card">
+      <div class="photo"></div>
+      <h3>최민혁</h3>
+      <p>03.01.05</p>
+      <p>광주 북구 각화대로 33</p>
+    </div>
+
+    <div class="timer">
+      <div class="bar"><div id="progress"></div></div>
+      <p>남은 시간 <span id="time">30</span>초</p>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
